@@ -1,0 +1,10 @@
+# Never commit proprietary firmware dumps, build artifacts, or secrets
+*.bin
+*.elf
+*.hex
+*psk*
+*secret*
+*state.json
+.env
+__pycache__/
+*.pyc
